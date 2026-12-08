@@ -1,0 +1,124 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "PGE tariff",
+        "description": "Prices from the PGE Obrót and PGE Dystrybucja 2026 tariffs; net-billing value from PSE market prices (RCE).",
+        "data": {
+          "group": "Tariff group",
+          "phases": "Meter phases",
+          "billing_months": "Billing period (months)",
+          "capacity_band": "Annual consumption (capacity fee band)",
+          "prosumer": "Prosumer (subscription fee for prosumers)",
+          "winter_time_zones": "Zones follow winter time all year (meter clock not changed for summer time)",
+          "net_billing_mode": "Net-billing settlement price",
+          "deposit_coefficient": "Deposit correction factor",
+          "clamp_negative": "Negative market prices count as 0",
+          "energy_price_s1": "Own energy price S1 / all day, net (0 = tariff)",
+          "energy_price_s2": "Own energy price S2, net (0 = tariff)"
+        },
+        "data_description": {
+          "net_billing_mode": "Hourly RCE is the default for net-billing since July 2024; monthly RCEm is estimated from the month's prices so far.",
+          "deposit_coefficient": "1.23 since 28 December 2024.",
+          "energy_price_s1": "Set when you buy energy at a market offer instead of the PGE Obrót tariff."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "PGE tariff",
+        "description": "Prices from the PGE Obrót and PGE Dystrybucja 2026 tariffs; net-billing value from PSE market prices (RCE).",
+        "data": {
+          "group": "Tariff group",
+          "phases": "Meter phases",
+          "billing_months": "Billing period (months)",
+          "capacity_band": "Annual consumption (capacity fee band)",
+          "prosumer": "Prosumer (subscription fee for prosumers)",
+          "winter_time_zones": "Zones follow winter time all year (meter clock not changed for summer time)",
+          "net_billing_mode": "Net-billing settlement price",
+          "deposit_coefficient": "Deposit correction factor",
+          "clamp_negative": "Negative market prices count as 0",
+          "energy_price_s1": "Own energy price S1 / all day, net (0 = tariff)",
+          "energy_price_s2": "Own energy price S2, net (0 = tariff)"
+        },
+        "data_description": {
+          "net_billing_mode": "Hourly RCE is the default for net-billing since July 2024; monthly RCEm is estimated from the month's prices so far.",
+          "deposit_coefficient": "1.23 since 28 December 2024.",
+          "energy_price_s1": "Set when you buy energy at a market offer instead of the PGE Obrót tariff."
+        }
+      }
+    }
+  },
+  "selector": {
+    "group": {
+      "options": {
+        "G11": "G11",
+        "G12": "G12",
+        "G12w": "G12w",
+        "G12n": "G12n"
+      }
+    },
+    "phases": {
+      "options": {
+        "1": "1-phase",
+        "3": "3-phase"
+      }
+    },
+    "billing_months": {
+      "options": {
+        "1": "1",
+        "2": "2",
+        "6": "6"
+      }
+    },
+    "capacity_band": {
+      "options": {
+        "below_500": "below 500 kWh",
+        "500_1200": "500–1200 kWh",
+        "1200_2800": "1200–2800 kWh",
+        "above_2800": "above 2800 kWh"
+      }
+    },
+    "net_billing_mode": {
+      "options": {
+        "hourly": "Hourly RCE",
+        "quarter_hour": "15-minute RCE",
+        "monthly": "Monthly RCEm"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "tariff_zone": {
+        "name": "Tariff zone",
+        "state": {
+          "S1": "S1 (day)",
+          "S2": "S2 (night)"
+        }
+      },
+      "energy_price": {
+        "name": "Energy price"
+      },
+      "distribution_price": {
+        "name": "Distribution price"
+      },
+      "total_price_net": {
+        "name": "Total price net"
+      },
+      "total_price_gross": {
+        "name": "Total price gross"
+      },
+      "fixed_fees": {
+        "name": "Fixed monthly fees"
+      },
+      "feed_in_price": {
+        "name": "Net-billing feed-in price"
+      },
+      "rce_price": {
+        "name": "Market price RCE"
+      }
+    }
+  }
+}

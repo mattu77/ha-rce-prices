@@ -1,0 +1,124 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Taryfa PGE",
+        "description": "Ceny z taryf PGE Obrót i PGE Dystrybucja na 2026; wartość net-billing z rynkowych cen energii PSE (RCE).",
+        "data": {
+          "group": "Grupa taryfowa",
+          "phases": "Liczba faz licznika",
+          "billing_months": "Okres rozliczeniowy (miesiące)",
+          "capacity_band": "Roczne zużycie (próg opłaty mocowej)",
+          "prosumer": "Prosument (opłata abonamentowa dla prosumentów)",
+          "winter_time_zones": "Strefy wg czasu zimowego przez cały rok (zegar licznika nie zmienia czasu)",
+          "net_billing_mode": "Cena rozliczenia net-billing",
+          "deposit_coefficient": "Współczynnik korekcyjny depozytu",
+          "clamp_negative": "Ujemne ceny rynkowe liczone jako 0",
+          "energy_price_s1": "Własna cena energii S1 / całodobowa, netto (0 = taryfa)",
+          "energy_price_s2": "Własna cena energii S2, netto (0 = taryfa)"
+        },
+        "data_description": {
+          "net_billing_mode": "Godzinowa RCE jest domyślna w net-billingu od lipca 2024; miesięczna RCEm jest szacowana z dotychczasowych cen w miesiącu.",
+          "deposit_coefficient": "1,23 od 28 grudnia 2024.",
+          "energy_price_s1": "Ustaw, gdy kupujesz energię w ofercie rynkowej zamiast taryfy PGE Obrót."
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Taryfa PGE",
+        "description": "Ceny z taryf PGE Obrót i PGE Dystrybucja na 2026; wartość net-billing z rynkowych cen energii PSE (RCE).",
+        "data": {
+          "group": "Grupa taryfowa",
+          "phases": "Liczba faz licznika",
+          "billing_months": "Okres rozliczeniowy (miesiące)",
+          "capacity_band": "Roczne zużycie (próg opłaty mocowej)",
+          "prosumer": "Prosument (opłata abonamentowa dla prosumentów)",
+          "winter_time_zones": "Strefy wg czasu zimowego przez cały rok (zegar licznika nie zmienia czasu)",
+          "net_billing_mode": "Cena rozliczenia net-billing",
+          "deposit_coefficient": "Współczynnik korekcyjny depozytu",
+          "clamp_negative": "Ujemne ceny rynkowe liczone jako 0",
+          "energy_price_s1": "Własna cena energii S1 / całodobowa, netto (0 = taryfa)",
+          "energy_price_s2": "Własna cena energii S2, netto (0 = taryfa)"
+        },
+        "data_description": {
+          "net_billing_mode": "Godzinowa RCE jest domyślna w net-billingu od lipca 2024; miesięczna RCEm jest szacowana z dotychczasowych cen w miesiącu.",
+          "deposit_coefficient": "1,23 od 28 grudnia 2024.",
+          "energy_price_s1": "Ustaw, gdy kupujesz energię w ofercie rynkowej zamiast taryfy PGE Obrót."
+        }
+      }
+    }
+  },
+  "selector": {
+    "group": {
+      "options": {
+        "G11": "G11",
+        "G12": "G12",
+        "G12w": "G12w",
+        "G12n": "G12n"
+      }
+    },
+    "phases": {
+      "options": {
+        "1": "1-fazowy",
+        "3": "3-fazowy"
+      }
+    },
+    "billing_months": {
+      "options": {
+        "1": "1",
+        "2": "2",
+        "6": "6"
+      }
+    },
+    "capacity_band": {
+      "options": {
+        "below_500": "poniżej 500 kWh",
+        "500_1200": "500–1200 kWh",
+        "1200_2800": "1200–2800 kWh",
+        "above_2800": "powyżej 2800 kWh"
+      }
+    },
+    "net_billing_mode": {
+      "options": {
+        "hourly": "Godzinowa RCE",
+        "quarter_hour": "15-minutowa RCE",
+        "monthly": "Miesięczna RCEm"
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "tariff_zone": {
+        "name": "Strefa taryfowa",
+        "state": {
+          "S1": "S1 (dzienna)",
+          "S2": "S2 (nocna)"
+        }
+      },
+      "energy_price": {
+        "name": "Cena energii"
+      },
+      "distribution_price": {
+        "name": "Cena dystrybucji"
+      },
+      "total_price_net": {
+        "name": "Cena łączna netto"
+      },
+      "total_price_gross": {
+        "name": "Cena łączna brutto"
+      },
+      "fixed_fees": {
+        "name": "Opłaty stałe miesięcznie"
+      },
+      "feed_in_price": {
+        "name": "Cena energii oddanej (net-billing)"
+      },
+      "rce_price": {
+        "name": "Rynkowa cena energii RCE"
+      }
+    }
+  }
+}

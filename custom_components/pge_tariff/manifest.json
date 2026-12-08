@@ -1,0 +1,14 @@
+{
+  "domain": "pge_tariff",
+  "name": "PGE Tariff",
+  "codeowners": [
+    "@mattu77"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/mattu77/ha-pge-tariff",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/mattu77/ha-pge-tariff/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
