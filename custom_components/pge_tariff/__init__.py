@@ -6,10 +6,9 @@ from homeassistant.const import Platform
 from homeassistant.core import HomeAssistant, callback
 from homeassistant.helpers.event import async_track_utc_time_change
 
-from .const import CONF_GROUP
 from .coordinator import PgeTariffCoordinator
 
-PLATFORMS = [Platform.SENSOR]
+PLATFORMS = [Platform.SELECT, Platform.SENSOR]
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
@@ -31,11 +30,6 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 
 
 async def _async_options_updated(hass: HomeAssistant, entry: ConfigEntry) -> None:
-    title = f"PGE {entry.options.get(CONF_GROUP)}"
-    if entry.title.startswith("PGE G") and entry.title != title:  # keep a title the user chose
-        # the title change calls this listener again, which then reloads
-        hass.config_entries.async_update_entry(entry, title=title)
-        return
     await hass.config_entries.async_reload(entry.entry_id)
 
 

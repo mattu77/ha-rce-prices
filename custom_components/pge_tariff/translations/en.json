@@ -119,6 +119,11 @@
       "rce_price": {
         "name": "Market price RCE"
       }
+    },
+    "select": {
+      "tariff_group": {
+        "name": "Tariff group"
+      }
     }
   }
 }

@@ -119,6 +119,11 @@
       "rce_price": {
         "name": "Rynkowa cena energii RCE"
       }
+    },
+    "select": {
+      "tariff_group": {
+        "name": "Grupa taryfowa"
+      }
     }
   }
 }

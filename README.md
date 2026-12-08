@@ -32,7 +32,8 @@ Per-kWh totals (net) on the 2026 tariffs:
 Copy `custom_components/pge_tariff` to your Home Assistant `config/custom_components`
 folder (or add this repository to HACS as a custom repository), restart, then
 *Settings → Devices & services → Add integration → PGE Tariff*. You can add the
-integration more than once, for example to compare tariff groups.
+integration more than once, for example to compare tariff groups. The tariff group
+can also be switched from a dashboard with the "Tariff group" select entity.
 
 ## Settings
 
