@@ -1,0 +1,15 @@
+{
+  "domain": "rce_prices",
+  "name": "RCE Prices",
+  "codeowners": [
+    "@mattu77"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/mattu77/ha-rce-prices",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/mattu77/ha-rce-prices/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

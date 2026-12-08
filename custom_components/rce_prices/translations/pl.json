@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Ceny RCE",
+        "description": "Rynkowe ceny energii z PSE: RCE dla każdych 15 minut i godziny oraz miesięczna RCEm. Nie ma nic do ustawienia; ceny aktualizują się automatycznie."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Już skonfigurowano."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "rce_15min": {
+        "name": "Cena 15-minutowa"
+      },
+      "rce_hour": {
+        "name": "Cena godzinowa"
+      },
+      "rcem": {
+        "name": "Cena miesięczna (RCEm)"
+      },
+      "rce_month_average": {
+        "name": "Średnia w tym miesiącu"
+      }
+    }
+  }
+}

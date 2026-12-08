@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "RCE Prices",
+        "description": "Market energy prices from PSE: RCE for every 15 minutes and hour, and the monthly RCEm. Nothing to configure; prices update automatically."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "rce_15min": {
+        "name": "15-minute price"
+      },
+      "rce_hour": {
+        "name": "Hourly price"
+      },
+      "rcem": {
+        "name": "Monthly price (RCEm)"
+      },
+      "rce_month_average": {
+        "name": "Average this month"
+      }
+    }
+  }
+}
